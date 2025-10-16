@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelVN</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="navbar-brand">TravelVN</a>
+        <div class="hamburger-menu" id="hamburgerMenu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" onclick="closeMenu()">Home</a></li>
+            <li><a href="#destinations" onclick="closeMenu()">Destinations</a></li>
+            <li><a href="#experiences" onclick="closeMenu()">Experiences</a></li>
+            <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+            <li><a href="#about" onclick="closeMenu()">About Us</a></li>
+            <li><a href="#testimonials" onclick="closeMenu()">Testimonials</a></li>
+            <li><a href="#faq" onclick="closeMenu()">FAQ</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-section" id="hero">
+        <div class="slider-container">
+            <div class="slider-wrapper">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slide active">
+                        <img src="asset/anhnui.jpg" alt="Petualangan Gunung">
+                        <div class="slide-content">
+                            <h1 class="slide-title">Chinh Phục Những Ngọn Núi</h1>
+                            <h2 class="slide-subtitle">Khám phá những đỉnh núi hùng vĩ </h2>
+                            <p class="slide-description">Trải nghiệm những khung cảnh núi non hùng vĩ và những cung
+                                đường trekking đầy thử thách, mang đến cho bạn ký ức khó quên cùng tầm nhìn toàn cảnh
+                                tuyệt đẹp của thiên nhiên hoang sơ..</p>
+                            <button class="explore-btn" onclick="scrollToSection('destinations')">Explore Now</button>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="asset/anhrung.webp" alt="Pelarian Hutan">
+                        <div class="slide-content">
+                            <h1 class="slide-title">Hòa Mình Giữa Rừng Xanh</h1>
+                            <h2 class="slide-subtitle">Bước vào hoang dã</h2>
+                            <p class="slide-description">Hòa mình vào thiên nhiên hoang sơ, nơi những cánh rừng cổ thụ
+                                thì thầm câu chuyện của thời gian và muông thú tự do dạo bước trong môi trường sống tự
+                                nhiên, tạo nên những khoảnh khắc kỳ diệu.</p>
+                            <button class="explore-btn" onclick="scrollToSection('destinations')">Book
+                                Adventure</button>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="asset/tropical_converted.webp" alt="">
+                        <div class="slide-content">
+                            <h1 class="slide-title">Thiên Đường Giữa Lòng Đại Dương</h1>
+                            <h2 class="slide-subtitle">Biển Xanh Vô Tận</h2>
+                            <p class="slide-description">Đắm mình trong làn nước trong vắt, cảm nhận làn gió biển mát
+                                lành và chiêm ngưỡng hoàng hôn rực rỡ vẽ nên bức tranh trời mây đầy sắc màu trên đường
+                                chân trời bất tận.</p>
+                            <button class="explore-btn" onclick="scrollToSection('destinations')">Plan Trip</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="nav-button prev" onclick="prevSlide()" aria-label="Previous Slide">‹</button>
+            <button class="nav-button next" onclick="nextSlide()" aria-label="Next Slide">›</button>
+            <div class="slide-indicators" id="indicators"></div>
+            <div class="scroll-down" onclick="scrollToSection('destinations')" aria-label="Scroll to next section">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section destinations" id="destinations">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <div class="container">
+            <h2 class="section-title">Điểm Đến Nổi Bật</h2>
+            <p class="section-content">
+                Khám phá những điểm đến ngoạn mục nhất thế giới, từ những đỉnh núi hùng vĩ đến bãi biển nguyên sơ. Mỗi
+                hành trình đều mang đến trải nghiệm độc đáo, để lại những kỷ niệm đáng nhớ suốt đời
+            </p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="asset/548295421_1858398545066540_2674540123470852293_n.jpg" alt="Tà Xùa Adventures">
+                    <h3>Tà Xùa</h3>
+                    <p>Trải nghiệm cảm giác trekking ở độ cao, hít thở bầu không khí trong lành và chiêm
+                        ngưỡng cảnh quan Tà Xùa hùng vĩ khiến bạn ngỡ ngàng ở mỗi bước chân.</p>
+                </div>
+                <div class="card">
+                    <img src="asset/546226826_1084092537216463_4797788302341474939_n.jpg" alt="Mã Pí Lèng">
+                    <h3>Mã Pí Lèng</h3>
+                    <p>Đèo Mã Pí Lèng ở Hà Giang là một trong những con đèo ngoạn mục nhất Việt Nam, uốn lượn giữa vách
+                        núi dựng đứng và thung lũng sâu.</p>
+                </div>
+                <div class="card">
+                    <img src="asset/images.jpg" alt="Cultural Journeys">
+                    <h3>Cột cờ Lũng Cú</h3>
+                    <p>Lũng Cú là điểm cực Bắc thiêng liêng của Tổ quốc, nơi có cột cờ sừng sững – biểu tượng của niềm
+                        tự hào và chủ quyền quốc gia.</p>
+                </div>
+                <div class="card">
+                    <img src="asset/vlh.jpg" alt="Ha Long Bay">
+                    <h3>Vịnh Hạ Long</h3>
+                    <p>Dành cho những ai yêu thích mạo hiểm, mang đến các hoạt động hấp dẫn như chèo thuyền
+                        vượt thác, dù lượn và leo núi trong khung cảnh thiên nhiên kỳ vĩ.</p>
+                </div>
+                <div class="card">
+                    <img src="asset/wild-safari.webp" alt="khám phá động vật hoang dã">
+                    <h3>Động Vật Hoang Dã</h3>
+                    <p>Bắt đầu một hành trình khó quên qua những công viên quốc gia và khu bảo tồn thiên nhiên, nơi bạn
+                        có thể tận mắt chứng kiến thế giới hoang dã đầy kỳ thú.</p>
+                </div>
+                <div class="card">
+                    <img src="asset/anhyoga.jpg" alt="nghỉ dưỡng sức khỏe">
+                    <h3>Phục Hồi Sức Khỏe</h3>
+                    <p>Tái tạo năng lượng cho tâm trí, cơ thể và tâm hồn bạn với những kỳ nghỉ yên bình, tập trung vào
+                        yoga, thiền định và chăm sóc sức khỏe toàn diện.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="content-section experiences" id="experiences">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <div class="container">
+            <h2 class="section-title">Những Trải Nghiệm Khác Biệt</h2>
+            <p class="section-content">
+                Không chỉ dừng lại ở điểm đến, chúng tôi mang đến những trải nghiệm độc đáo được chọn lọc kỹ lưỡng, giúp
+                bạn hoà mình sâu hơn vào văn hoá địa phương, tận hưởng những cuộc phiêu lưu kịch tính và những phút giây
+                thư thái yên bình.
+            </p>
+
+            <div class="experiences-zigzag-layout">
+                <div class="experience-item visible">
+                    <div class="experience-image">
+                        <img src="asset/anhnui2.jpg" alt="Hiking & Trekking">
+                    </div>
+                    <div class="experience-content">
+                        <h3>Hành trình trekking & chinh phục núi rừng</h3>
+                        <p>"Hãy dấn bước vào trái tim của thiên nhiên cùng các tour leo núi và trekking được hướng dẫn
+                            bởi chuyên gia. Từ những cuộc dạo bước nhẹ nhàng qua thung lũng thơ mộng đến những hành
+                            trình chinh phục đỉnh núi hùng vĩ, chúng tôi có lựa chọn phù hợp cho mọi thể lực. Khám phá
+                            thác nước ẩn mình, rừng già cổ kính và khung cảnh toàn cảnh tuyệt đẹp, trong làn không khí
+                            trong lành, tươi mới. Các hướng dẫn viên giàu kinh nghiệm của chúng tôi sẽ đảm bảo an toàn
+                            cho bạn và chia sẻ kiến thức thú vị về hệ thực vật, động vật địa phương.</p>
+                    </div>
+                </div>
+                <div class="experience-item visible">
+                    <div class="experience-image">
+                        <img src="asset/tropical-island.webp" alt="Beach & Island Hopping">
+                    </div>
+                    <div class="experience-content">
+                        <h3>Hành trình khám phá biển & đảo</h3>
+                        <p>Hãy thoát mình đến những bờ biển ngập nắng vàng và khám phá các vịnh nhỏ tách biệt với trải
+                            nghiệm khám phá biển đảo tuyệt vời nhất. Lướt thuyền qua làn nước trong vắt, lặn ngắm rạn
+                            san hô rực rỡ sắc màu và thư giãn trên bãi cát trắng tinh khôi. Mỗi hòn đảo đều mang một nét
+                            quyến rũ riêng - từ những khu chợ nhộn nhịp đến những đầm phá yên bình. Thưởng thức hải sản
+                            tươi ngon, tham gia các môn thể thao dưới nước đầy hứng khởi, hoặc đơn giản là thả lỏng dưới
+                            ánh nắng nhiệt đới.</p>
+                    </div>
+                </div>
+                <div class="experience-item visible">
+                    <div class="experience-image">
+                        <img src="asset/autentik-culture.jpg" alt="Cultural Immersion">
+                    </div>
+                    <div class="experience-content">
+                        <h3>Khám phá & hoà nhập văn hoá địa phương</h3>
+                        <p>Hãy bước ra khỏi những lối mòn du lịch quen thuộc để thật sự kết nối với văn hoá địa phương.
+                            Các tour trải nghiệm văn hoá của chúng tôi mang đến những hoạt động thực tế như lớp học nấu
+                            ăn truyền thống, xưởng thủ công, thăm cộng đồng hay lưu trú tại nhà dân. Bạn sẽ được tìm
+                            hiểu những phong tục xưa, tham gia lễ hội địa phương và cảm nhận sự hiếu khách ấm áp từ
+                            chính cộng đồng bản xứ. Đây là hành trình du lịch không chỉ mở mang tầm nhìn mà còn nuôi
+                            dưỡng tâm hồn bạn.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section gallery" id="gallery">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <div class="container">
+            <h2 class="section-title">Bộ sưu tập hành trình</h2>
+            <p class="section-content">
+                Một hành trình thị giác qua những khoảnh khắc tuyệt vời và phong cảnh ngoạn mục mà các du khách của
+                chúng tôi đã trải nghiệm.
+                Hãy để những hình ảnh này truyền cảm hứng cho chuyến phiêu lưu tiếp theo của bạn cùng chúng tôi.
+            </p>
+            <div class="gallery-grid">
+                <div class="gallery-item visible">
+                    <img src="asset/danau biru_converted.jpg" alt="Danau Biru">
+                    <div class="gallery-item-overlay">
+                        <h3>Azure Lake</h3>
+                        <p>Peaceful waters reflecting the sky.</p>
+                    </div>
+                </div>
+                <div class="gallery-item visible">
+                    <img src="asset/sandy-beach.jpg" alt="Pantai Berpasir">
+                    <div class="gallery-item-overlay">
+                        <h3>Sandy Beach</h3>
+                        <p>Golden sands and clear blue waves.</p>
+                    </div>
+                </div>
+                <div class="gallery-item visible">
+                    <img src="asset/ancient temple.jpg" alt="Kuil Kuno">
+                    <div class="gallery-item-overlay">
+                        <h3>Ancient Temple</h3>
+                        <p>A journey through timeless history.</p>
+                    </div>
+                </div>
+                <div class="gallery-item visible">
+                    <img src="asset/mountain-view.webp" alt="Pemandangan Gunung">
+                    <div class="gallery-item-overlay">
+                        <h3>Mountain View</h3>
+                        <p>Majestic peaks and serene vistas.</p>
+                    </div>
+                </div>
+                <div class="gallery-item visible">
+                    <img src="asset/misty-forest.jpg" alt="Hutan Kabut">
+                    <div class="gallery-item-overlay">
+                        <h3>Misty Forest</h3>
+                        <p>Enchanting trails in a mystical woods.</p>
+                    </div>
+                </div>
+                <div class="gallery-item visible">
+                    <img src="asset/beach sunset_converted.jpg" alt="Sunset Pantai">
+                    <div class="gallery-item-overlay">
+                        <h3>Beach Sunset</h3>
+                        <p>Golden hour by the tranquil sea.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section about" id="about">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <div class="container">
+            <h2 class="section-title">Tại Sao Chọn Chúng Tôi?</h2>
+            <p class="section-content">
+                Chúng tôi tận tâm mang đến những trải nghiệm du lịch khó quên với sự tập trung vào dịch vụ cá nhân hóa,
+                tính bền vững và hành trình khám phá đích thực.
+            </p>
+            <div class="cards-grid">
+                <div class="card visible">
+                    <img src="asset/sable-flow-T74mVg__F_k-unsplash.webp" alt="Panduan Ahli">
+                    <h3>Hướng dẫn chuyên gia</h3>
+                    <p>Những hướng dẫn viên giàu kinh nghiệm của chúng tôi là những người địa phương đầy nhiệt huyết, am
+                        hiểu sâu sắc về điểm đến, đảm bảo cho bạn một hành trình phong phú và an toàn.</p>
+                </div>
+                <div class="card visible">
+                    <img src="asset/ming-labs-YezSycO8W3U-unsplash_converted.jpg" alt="Dukungan 24/7">
+                    <h3>Đội Ngũ Hỗ trợ bạn 24/7</h3>
+                    <p>Từ khâu lên kế hoạch đến thực hiện, đội ngũ tận tâm của chúng tôi luôn sẵn sàng hỗ trợ 24/7, mang
+                        đến cho bạn một trải nghiệm du lịch trọn vẹn và không lo lắng.</p>
+                </div>
+                <div class="card visible">
+                    <img src="asset/graham-mansfield-E8VOttj22s4-unsplash_converted.jpg" alt="Perjalanan Khusus">
+                    <h3>Hành trình thiết kế riêng</h3>
+                    <p>Chúng tôi tin vào những trải nghiệm du lịch cá nhân hoá. Mỗi hành trình đều được thiết kế riêng
+                        để phù hợp với sở thích, ngân sách và phong cách du lịch của bạn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section testimonials" id="testimonials">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <div class="container">
+            <h2 class="section-title">Cảm Nhận Từ Khách Hàng</h2>
+            <p class="section-content">
+                Đừng chỉ nghe từ chúng tôi! Hãy đọc những lời chia sẻ từ các du khách hài lòng đã trải nghiệm hành trình
+                đáng nhớ cùng chúng tôi.
+            </p>
+
+            <div class="cards-grid">
+                <div class="card testimonial-card visible">
+                    <img src="asset/David.jpg" alt="Client 1">
+                    <h3>David McCullough Jr.</h3>
+                    <p>“Leo lên núi không phải để cắm cờ, mà là để đón nhận thử thách, tận hưởng không khí và ngắm nhìn
+                        quang cảnh. Leo lên núi để bạn có thể nhìn thấy thế giới, chứ không phải để thế giới nhìn thấy
+                        bạn”</p>
+                    <div class="author">- David McCullough Jr.</div>
+                </div>
+                <div class="card testimonial-card visible">
+                    <img src="asset/hilary.jpg" alt="Client 2">
+                    <h3>Sir Edmund Hillary</h3>
+                    <p> “Bạn không cần phải là anh hùng để đạt được những điều vĩ đại—để cạnh tranh. Bạn chỉ cần là một
+                        chàng trai bình thường, có đủ động lực để đạt được những mục tiêu đầy thử thách”</p>
+                    <div class="author">- Sir Edmund Hillary</div>
+                </div>
+                <div class="card testimonial-card visible">
+                    <img src="asset/Dag.jpg" alt="Client 3">
+                    <h3>Dag Hammerskjold</h3>
+                    <p>“Đừng bao giờ đo chiều cao của một ngọn núi cho đến khi bạn lên đến đỉnh. Khi đó, bạn sẽ thấy nó
+                        thấp đến mức nào.” </p>
+                    <div class="author">- Dag Hammerskjold</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section faq" id="faq">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <div class="container">
+            <h2 class="section-title">Giải đáp nhanh</h2>
+            <p class="section-content">
+                Có thắc mắc? Chúng tôi có câu trả lời. Hãy xem phần Câu hỏi thường gặp (FAQ) toàn diện của chúng tôi để
+                tìm hiểu các vấn đề phổ biến về đặt chỗ, điểm đến và mẹo du lịch.
+            </p>
+
+            <div class="faq-container">
+                <div class="faq-item visible">
+                    <h3>Làm sao để đặt chuyến?</h3>
+                    <p>Đặt chuyến đi cùng chúng tôi thật đơn giản! Chỉ cần vào mục Điểm đến hoặc Trải nghiệm, chọn
+                        chuyến đi bạn mong muốn rồi bấm vào nút Đặt ngay. Sau đó, bạn điền vào form đăng ký, và trong
+                        vòng 24 giờ, một chuyên viên du lịch của chúng tôi sẽ liên hệ lại để chốt các chi tiết.</p>
+                </div>
+                <div class="faq-item visible">
+                    <h3>Gói tour có những dịch vụ gì?</h3>
+                    <p>Các gói tour của chúng tôi thường bao gồm chỗ ở, hầu hết các bữa ăn, phương tiện di chuyển tại
+                        điểm đến, các chuyến tham quan có hướng dẫn viên và vé vào cửa những địa điểm được chỉ định. Tuỳ
+                        gói tour mà nội dung cụ thể có thể khác nhau, vì vậy vui lòng xem chi tiết của từng chuyến đi để
+                        biết danh sách đầy đủ. Lưu ý, vé máy bay đi và về điểm đến thường không được bao gồm, trừ khi có
+                        ghi rõ.</p>
+                </div>
+                <div class="faq-item visible">
+                    <h3>Are your trips suitable for solo travelers?</h3>
+                    <p>Absolutely! Many of our trips are perfect for solo travelers. We offer options for single
+                        supplements, and our group tours are a great way to meet like-minded adventurers. We focus on
+                        creating a welcoming and inclusive environment for everyone.</p>
+                </div>
+                <div class="faq-item visible">
+                    <h3>Người đi du lịch một mình có tham gia tour được không?</h3>
+                    <p>Chính sách huỷ tour của chúng tôi thay đổi tuỳ theo loại chuyến đi và thời điểm huỷ. Thông
+                        thường, bạn sẽ được hoàn tiền toàn bộ nếu huỷ trong một khoảng thời gian nhất định trước ngày
+                        khởi hành; các trường hợp huỷ muộn hơn sẽ được hoàn một phần hoặc nhận tín dụng cho chuyến đi
+                        khác. Vui lòng xem chi tiết điều khoản & điều kiện trong đơn đặt tour của bạn, hoặc liên hệ với
+                        đội ngũ hỗ trợ để được tư vấn cụ thể.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section contact" id="contact">
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-content">
+                Bạn có câu hỏi hoặc cần hỗ trợ lên kế hoạch du lịch? Hãy liên hệ với chúng tôi bất cứ lúc nào. Đội ngũ
+                của chúng tôi luôn sẵn sàng giúp bạn tạo nên hành trình hoàn hảo.
+            </p>
+
+            <div class="contact-content">
+                <div class="contact-form visible">
+                    <form action="#" method="POST">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subject of your message" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Your message" required></textarea>
+
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info visible">
+                    <h3>Get In Touch</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i>239 Phùng Chí Kiên, Trung Hòa, Hà Huy tập,Vinh_Nghệ An
+                        </li>
+                        <li><i class="fas fa-phone-alt"></i> +84123456789</li>
+                        <li><i class="fas fa-envelope"></i> info@Peter.com</li>
+                    </ul>
+                    <div class="social-media-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href=""><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.741379733984!2d105.693000!3d18.682000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3136ffb7c3e7e3b3%3A0x123456789abcdef!2s239%20Ph%C3%B9ng%20Ch%C3%AD%20Ki%C3%AAn%2C%20Trung%20Ho%C3%A0%2C%20H%C3%A0%20Huy%20T%E1%BA%ADp%2C%20TP%20Vinh%2C%20Ngh%E1%BB%87%20An!5e0!3m2!1svi!2s!4v1695000000000!5m2!1svi!2s"
+                            allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-credits">
+        <p>&copy; 2025 TravelVN. All rights reserved.</p>
+        <p>
+            developed by <a href="https://www.instagram.com/febriannrs1?igsh=ZW4yMWhkd2gzc3Ro" target="_blank"
+                rel="noopener noreferrer">MM9 peter PTK </a>.
+        <p> thanks for : claude and goodbye.</p>
+
+        image by <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">unsplash</a>.
+        Icons by <a href="https://fontawesome.com/" target="_blank" rel="noopener noreferrer">Font Awesome</a>.
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
